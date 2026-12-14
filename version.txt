@@ -36,8 +36,8 @@ hunting_UpdateInfo: 'Release'
 Npcrob_version: '2.0.1'
 Npcrob_UpdateInfo: 'The robbery cooldown now follows the character, so it survives a reconnect.'
 
-shoprob_version: '2.0.0'
-shoprob_UpdateInfo: 'Rebuilt from scratch: holdups, safe cracking, lockpick or crowbar registers, shoplifting, shootable cameras and a suspect description. The config is new, set it up again.'
+shoprob_version: '2.0.1'
+shoprob_UpdateInfo: 'Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations. Fixed the ox_inventory carry check with a full inventory. Tightened the register payout check on the server.'
 
 jewelry_version: '2.0.1'
 jewelry_UpdateInfo: 'Fixed the list of broken wall displays growing without a limit during a robbery.'
