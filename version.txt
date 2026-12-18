@@ -69,8 +69,8 @@ drugs_UpdateInfo: 'Release'
 r_ffa_version: '2.2.2'
 r_ffa_UpdateInfo: 'You must be at a join point to enter a lobby (R.Lobby.joinDistance, 0 = anywhere). Downed, cuffed or jailed players cannot join or duel. ESC no longer opens the pause menu.'
 
-r_store_version: '2.3.1'
-r_store_UpdateInfo: 'Store can no longer be used while dead (new R.DisableWhenDead option) and r_store:giveCredits ignores licenses that belong to no player'
+r_store_version: '2.4.0'
+r_store_UpdateInfo: 'Every test drive runs in its own routing bucket, so players do not see each other or get cars on top of each other (new R.TestDrivePrivate option)'
 
 r_bridge_version: '1.0.1'
 r_bridge_UpdateInfo: 'Release'
