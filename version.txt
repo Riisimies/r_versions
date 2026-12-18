@@ -1,8 +1,8 @@
 SellDrugs_version: '1.0.6'
 SellDrugs_UpdateInfo 'Fixed issues with formatting.'
 
-r_armwrestle_version: '1.0.0'
-r_armwrestle_UpdateInfo: 'First release'
+r_armwrestle_version: '1.0.1'
+r_armwrestle_UpdateInfo: 'Removed the optional bets feature. Arm Wrestling is now fully standalone with no framework code. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 
 Multijob_version: '1.0.1'
 
@@ -117,8 +117,8 @@ r_props_farm_version: '1.0.3'
 r_props_farm_UpdateInfo: 'New art style item images in assets/images/art'
 r_props_camping_version: '1.0.3'
 r_props_camping_UpdateInfo: 'New art style item images in assets/images/art'
-r_darts_version: '1.0.1'
-r_darts_UpdateInfo: 'The server now also logs a player who hits triples suspiciously often (new Validation.FlagTriples in the config), and Custom.OnSuspect gets the triple count.'
+r_darts_version: '1.0.2'
+r_darts_UpdateInfo: 'Removed the optional bets feature. Darts is now fully standalone with no framework code.'
 r_rx9_version: '1.1.2'
 r_rx9_UpdateInfo: 'Suppressor: real bore at the back and real knurled grips'
 r_rx45_version: '1.0.1'
