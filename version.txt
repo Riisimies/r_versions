@@ -45,11 +45,11 @@ jewelry_UpdateInfo: 'Fixed the list of broken wall displays growing without a li
 business_version: '1.0.1'
 business_UpdateInfo: 'Release'
 
-gangblocks_version: '1.0.3'
-gangblocks_UpdateInfo: 'Fixed old esx member check'
+gangblocks_version: '2.0.0'
+gangblocks_UpdateInfo: 'Gang Blocks v2 is a new script. Blocks are set up in game with /blockadmin. v1 blocks do not carry over, set them up again'
 
-gangjob_version: '1.0.6'
-gangjob_UpdateInfo: 'Fixed issues with stores + garages'
+gangjob_version: '2.0.0'
+gangjob_UpdateInfo: 'Gang Job v2 is a new script. Gangs are built in game with /gangadmin, members use the gang tablet. v1 gangs do not carry over, set them up again'
 
 lobaratory_version: '1.0.1'
 lobaratory_UpdateInfo: 'Release'
@@ -59,6 +59,9 @@ antihit_UpdateInfo: 'Rebuilt. The server runs the check, log, kick or custom act
 
 r_antihitbox_version: '2.0.0'
 r_antihitbox_UpdateInfo: 'Rebuilt. The server runs the check, log, kick or custom actions, custom peds with /antihitbox save, admin alerts, no ox_lib. New config, set it up again'
+
+gangareas_version: '1.0.0'
+gangareas_UpdateInfo: 'First release'
 
 gangarea_version: '1.0.1'
 gangarea_UpdateInfo: 'Release'
