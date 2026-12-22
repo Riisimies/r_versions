@@ -48,8 +48,8 @@ business_UpdateInfo: 'Release'
 gangblocks_version: '2.0.0'
 gangblocks_UpdateInfo: 'Gang Blocks v2 is a new script. Blocks are set up in game with /blockadmin. v1 blocks do not carry over, set them up again'
 
-gangjob_version: '2.0.0'
-gangjob_UpdateInfo: 'Gang Job v2 is a new script. Gangs are built in game with /gangadmin, members use the gang tablet. v1 gangs do not carry over, set them up again'
+gangjob_version: '2.0.1'
+gangjob_UpdateInfo: 'Fixes gang members, bosses and store purchases not saving on some databases. Failed saves now show in the panel and the server console'
 
 lobaratory_version: '1.0.1'
 lobaratory_UpdateInfo: 'Release'
