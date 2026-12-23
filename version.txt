@@ -69,8 +69,8 @@ gangarea_UpdateInfo: 'Release'
 drugs_version: '1.0.1'
 drugs_UpdateInfo: 'Release'
 
-r_ffa_version: '2.2.2'
-r_ffa_UpdateInfo: 'You must be at a join point to enter a lobby (R.Lobby.joinDistance, 0 = anywhere). Downed, cuffed or jailed players cannot join or duel. ESC no longer opens the pause menu.'
+r_ffa_version: '2.2.3'
+r_ffa_UpdateInfo: 'Fixed cash rewards and refunds being lost when the player’s inventory is full. The money now goes to the bank instead. Added revive support for ars_ambulancejob and tk_ambulancejob (R.Ambulance). Fonts now load from the script itself, not from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 
 r_store_version: '2.5.1'
 r_store_UpdateInfo: 'Credits are refunded when a delivery fails, cash that does not fit goes to the bank. Config unchanged.'
