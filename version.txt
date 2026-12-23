@@ -84,8 +84,8 @@ tophud_UpdateInfo: 'Small performance update'
 propertyrob_version: '1.0.1'
 propertyrob_UpdateInfo: 'Release'
 
-r_casino_version: '2.1.1'
-r_casino_UpdateInfo: 'Case rewards wait until the player has room, cash that does not fit goes to the bank, six new languages. Config unchanged.'
+r_casino_version: '2.1.2'
+r_casino_UpdateInfo: 'Plinko shows its multipliers again when you remove the 12-row board from the config. Config unchanged.'
 
 freeline_store_status: 'Suljettu!'
 freeline_store_message: 'Maksakaa ffa minulle niin kauppa palaa toimintaan!'
