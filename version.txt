@@ -48,8 +48,8 @@ business_UpdateInfo: 'Release'
 gangblocks_version: '2.0.1'
 gangblocks_UpdateInfo: 'Fixed cash payouts being lost when the player’s inventory is full. The money now goes to the bank instead.'
 
-gangjob_version: '2.0.2'
-gangjob_UpdateInfo: 'Treasury is refunded if a gang vehicle cannot be saved, cash that does not fit goes to the bank. Config unchanged.'
+gangjob_version: '2.1.0'
+gangjob_UpdateInfo: 'Import gangs in /gangadmin: bring in the gangs your framework already has with the same ID, name, ranks and members, offline ones too. On ESX, pick the jobs you use as gangs. Config unchanged. Replace the bridge and locales folders too.'
 
 lobaratory_version: '1.0.1'
 lobaratory_UpdateInfo: 'Release'
