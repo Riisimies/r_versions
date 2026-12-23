@@ -60,8 +60,8 @@ antihit_UpdateInfo: 'Rebuilt. The server runs the check, log, kick or custom act
 r_antihitbox_version: '2.0.0'
 r_antihitbox_UpdateInfo: 'Rebuilt. The server runs the check, log, kick or custom actions, custom peds with /antihitbox save, admin alerts, no ox_lib. New config, set it up again'
 
-gangareas_version: '1.0.0'
-gangareas_UpdateInfo: 'First release'
+gangareas_version: '1.0.1'
+gangareas_UpdateInfo: 'Fixed cash payouts being lost when the player’s inventory is full. The money now goes to the bank instead. Removed the test tab.'
 
 gangarea_version: '1.0.1'
 gangarea_UpdateInfo: 'Release'
