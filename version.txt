@@ -6,8 +6,8 @@ r_armwrestle_UpdateInfo: 'Removed the optional bets feature. Arm Wrestling is no
 
 Multijob_version: '1.0.1'
 
-Billing_version: '2.1.1'
-Billing_UpdateInfo: 'New R.Compat.allowedJobsOnly limits the esx_billing and okokBilling events to R.AllowedJobs. Safer balance check when several bills are paid at once. ESC no longer opens the pause menu.'
+Billing_version: '2.1.2'
+Billing_UpdateInfo: 'Fixed cash payments being lost when the player’s inventory is full and R.Account is set to cash. The money now goes to the bank instead. Bill payments that fail, or a missing society account, now show a clear message in the server console. Fonts are included in the script, so the UI no longer loads them from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 
 Grave_version: '2.0.4'
 Grave_UpdateInfo: 'Items are returned when the fence cannot pay, cash that does not fit goes to the bank, six new languages. Config unchanged.'
@@ -92,12 +92,12 @@ freeline_store_message: 'Maksakaa ffa minulle niin kauppa palaa toimintaan!'
 
 r_loading_version: '2.3.0'
 r_loading_UpdateInfo: 'Tips above the loading bar, the log shows which resource is loading, and the music player remembers volume and pause'
-r_billing_version: '2.1.1'
-r_billing_UpdateInfo: 'New R.Compat.allowedJobsOnly limits the esx_billing and okokBilling events to R.AllowedJobs. Safer balance check when several bills are paid at once. ESC no longer opens the pause menu.'
+r_billing_version: '2.1.2'
+r_billing_UpdateInfo: 'Fixed cash payments being lost when the player’s inventory is full and R.Account is set to cash. The money now goes to the bank instead. Bill payments that fail, or a missing society account, now show a clear message in the server console. Fonts are included in the script, so the UI no longer loads them from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 r_slasher_version: '1.0.4'
 r_slasher_UpdateInfo: 'Fixed cash payouts being lost when the player’s inventory is full. The money now goes to the bank instead. Database errors now show in the server console. Fonts now load from the script itself, not from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations. Files moved into subfolders: replace the whole script folder, keep your config.'
-r_storage_version: '2.0.0'
-r_storage_UpdateInfo: 'Rebuilt as a storage robbery: bolt cutters, three warehouse sizes, crowbar crates, noise and an alarm. New config, add the items from assets'
+r_storage_version: '2.0.1'
+r_storage_UpdateInfo: 'Fixed cash finds being lost when the player’s inventory is full. The money now goes to the bank instead. Players are now told when a find does not fit in their pockets. Fixed the carry check letting items through when the inventory call fails. Added German, French, Spanish, Portuguese (BR), Polish, Turkish and Hungarian translations.'
 r_props_drinks_version: '1.0.2'
 r_props_drinks_UpdateInfo: 'New art style item images in assets/images/art'
 r_props_christmas_version: '1.0.2'
