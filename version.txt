@@ -72,8 +72,8 @@ drugs_UpdateInfo: 'Release'
 r_ffa_version: '2.2.3'
 r_ffa_UpdateInfo: 'Fixed cash rewards and refunds being lost when the player’s inventory is full. The money now goes to the bank instead. Added revive support for ars_ambulancejob and tk_ambulancejob (R.Ambulance). Fonts now load from the script itself, not from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 
-r_store_version: '2.5.1'
-r_store_UpdateInfo: 'Credits are refunded when a delivery fails, cash that does not fit goes to the bank. Config unchanged.'
+r_store_version: '2.5.2'
+r_store_UpdateInfo: 'Fixed bought weapons not reaching the player on ESX servers that keep weapons in the loadout. On those servers, a weapon that can’t be delivered is now refused before any credits are taken, for example when the player already owns it.'
 
 r_bridge_version: '1.0.1'
 r_bridge_UpdateInfo: 'Release'
