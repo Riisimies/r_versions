@@ -9,8 +9,8 @@ Multijob_version: '1.0.1'
 Billing_version: '2.1.2'
 Billing_UpdateInfo: 'Fixed cash payments being lost when the player’s inventory is full and R.Account is set to cash. The money now goes to the bank instead. Bill payments that fail, or a missing society account, now show a clear message in the server console. Fonts are included in the script, so the UI no longer loads them from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 
-Grave_version: '2.0.4'
-Grave_UpdateInfo: 'Items are returned when the fence cannot pay, cash that does not fit goes to the bank, six new languages. Config unchanged.'
+Grave_version: '2.0.5'
+Grave_UpdateInfo: 'Fixed the buyer message being cut off, right click cancelling a dig, and text UI prompts staying on screen after a restart. Config unchanged.'
 
 Container_version: '1.1.0'
 Container_UpdateInfo: 'Added chances to items'
@@ -21,8 +21,8 @@ Bankrob_UpdateInfo: 'Modified doorsystem to work with ox_doorlock'
 r_vehicleshop_version: '2.0.3'
 r_vehicleshop_UpdateInfo: 'Fixed cash refunds being lost when the player’s inventory is full. The money now goes to the bank instead. Failed vehicle saves now show the reason in the server console. Closing the menu with ESC no longer opens the pause menu. Fonts now load from the script itself, not from Google. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations.'
 
-Atmrob_version: '2.0.3'
-Atmrob_UpdateInfo: 'Fixed cash payouts being lost when the player’s inventory is full. The money now goes to the bank instead. Fixed the carry check letting items through when the inventory call fails. Added German, French, Spanish, Portuguese (BR), Polish and Turkish translations. Files moved into subfolders: replace the whole script folder, keep your config.'
+Atmrob_version: '2.0.4'
+Atmrob_UpdateInfo: 'Fixed the hacking window covering its instructions, right click cancelling a robbery step, and a hidden bag, help text or props left behind after a restart. Config unchanged.'
 
 Scuba_version: '1.0.3'
 Scuba_UpdateInfo: 'Fixed issues with progressbar'
