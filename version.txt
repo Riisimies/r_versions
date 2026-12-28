@@ -48,8 +48,8 @@ business_UpdateInfo: 'Release'
 gangblocks_version: '2.0.1'
 gangblocks_UpdateInfo: 'Fixed cash payouts being lost when the player’s inventory is full. The money now goes to the bank instead.'
 
-gangjob_version: '2.1.1'
-gangjob_UpdateInfo: 'Clearer admin panel and tablet, updated translations. Config unchanged. Replace the locales folder too.'
+gangjob_version: '2.1.2'
+gangjob_UpdateInfo: 'Dirty money now works in the gang shop on QBCore and Qbox with ox_inventory or qs-inventory. In existing gangs, set the shop items to dirty money in /gangadmin. /setgang on QBCore and Qbox now updates the player’s Gang Job membership too. The "joined the gang" notification no longer shows on every login. Added a marker at the gang garage that shows while you are driving a gang vehicle back. Config unchanged.'
 
 lobaratory_version: '1.0.1'
 lobaratory_UpdateInfo: 'Release'
