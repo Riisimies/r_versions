@@ -60,8 +60,8 @@ antihit_UpdateInfo: 'Rebuilt. The server runs the check, log, kick or custom act
 r_antihitbox_version: '2.0.0'
 r_antihitbox_UpdateInfo: 'Rebuilt. The server runs the check, log, kick or custom actions, custom peds with /antihitbox save, admin alerts, no ox_lib. New config, set it up again'
 
-gangareas_version: '1.0.2'
-gangareas_UpdateInfo: 'Drivers are now pulled out of moving cars reliably during a capture. An NPC that gets back in its car is pulled out again, and the car no longer turns with the player. Fixed NPCs sometimes not raising their hands. Dirty money now works on QBCore and Qbox with ox_inventory or qs-inventory. Config unchanged.'
+gangareas_version: '1.0.3'
+gangareas_UpdateInfo: 'R.Blips.show: set it to ’gangs’ and only gang members see the zones on the map. The default ’all’ works as before. Kills and deaths during a capture are now counted reliably, also with tk_ambulancejob and other scripts that keep a downed player alive. Gang info is cleared right away when a player switches character. Config: one new line, show in R.Blips. Without it everyone sees the zones.'
 
 gangarea_version: '1.0.1'
 gangarea_UpdateInfo: 'Release'
